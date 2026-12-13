@@ -51,3 +51,9 @@ npx wrangler d1 execute salvagewars --remote --command "DELETE FROM signups WHER
 ## Your own domain
 
 In the Worker's Settings > Domains & Routes, add your domain. If you plan to show ads, put `app-ads.txt` in `public/` at that point.
+
+## Player comments (/comments)
+
+Public comments with one level of replies. The Worker creates the `comments` table by itself. Moderation is built in: the game's bad-word list, no links, at most 3 posts per 10 minutes from one connection, and a comment is hidden automatically after 3 reports.
+
+To hide, show or delete comments yourself, open `/admin`. It needs a secret: in the Cloudflare dashboard open the Worker > Settings > Variables and Secrets, add a **Secret** named `ADMIN_KEY` with a long password of your own, and type that key on the admin page.

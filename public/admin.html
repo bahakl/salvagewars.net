@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Comments admin | Salvage Wars</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main id="main" class="wrap prose">
+    <h1>Comments admin</h1>
+    <p>Enter the admin key (the <code>ADMIN_KEY</code> secret of the Worker). It is kept only in this tab.</p>
+    <form id="key-form" class="panel">
+      <div class="field">
+        <label for="k">Admin key</label>
+        <input type="text" id="k" autocomplete="off" required>
+      </div>
+      <button class="btn" type="submit">Load comments</button>
+      <p class="status" role="status"></p>
+    </form>
+    <ol class="comments" id="list"></ol>
+  </main>
+  <script>
+  (function () {
+    var key = '';
+    var list = document.getElementById('list');
+    var status = document.querySelector('.status');
+    function api(data) {
+      data.key = key;
+      return fetch('/api/admin', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+        .then(function (r) { return r.json().then(function (b) { return { ok: r.ok, body: b }; }); });
+    }
+    function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+    function load() {
+      api({ action: 'list' }).then(function (res) {
+        if (!res.ok) { status.textContent = res.body.error || 'Error'; return; }
+        status.textContent = res.body.comments.length + ' comments';
+        list.textContent = '';
+        res.body.comments.forEach(function (c) {
+          var li = el('li', 'comment' + (c.parent_id ? ' reply' : ''));
+          li.appendChild(el('p', 'comment-head', '#' + c.id + (c.parent_id ? ' (reply to #' + c.parent_id + ')' : '') + ' · ' + c.nickname + ' · ' + c.created_at.slice(0, 16).replace('T', ' ') + ' · reports ' + c.reports + (c.hidden ? ' · HIDDEN' : '')));
+          li.appendChild(el('p', 'comment-body', c.message));
+          var p = el('p', 'comment-actions');
+          [['hide', 'Hide'], ['show', 'Show'], ['delete', 'Delete']].forEach(function (a) {
+            var b = el('button', 'link-btn', a[1]); b.type = 'button';
+            b.addEventListener('click', function () {
+              if (a[0] === 'delete' && b.dataset.armed !== '1') { b.dataset.armed = '1'; b.textContent = 'Tap again to delete'; return; }
+              api({ action: a[0], id: c.id }).then(load);
+            });
+            p.appendChild(b);
+          });
+          li.appendChild(p);
+          list.appendChild(li);
+        });
+      });
+    }
+    document.getElementById('key-form').addEventListener('submit', function (e) {
+      e.preventDefault(); key = document.getElementById('k').value.trim(); load();
+    });
+  })();
+  </script>
+</body>
+</html>

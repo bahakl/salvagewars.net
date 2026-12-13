@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Player comments | Salvage Wars</title>
+  <meta name="description" content="What Salvage Wars players think: ideas, opinions and suggestions. Post your own.">
+  <meta name="theme-color" content="#1E3441">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/big-shoulders-stencil-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap">
+      <a class="brand" href="/">Salvage Wars</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/#community">Community</a>
+        <a href="/#feedback">Private feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="wrap split">
+        <div>
+          <h2>Player comments</h2>
+          <p class="intro">Ideas, opinions, what you'd like next. Everything here is public, so other players can read it and reply. Found a bug or want to tell us something privately? Use the <a href="/#feedback">feedback form</a> instead.</p>
+          <p class="intro rules">Keep it friendly: no insults, no links, no personal details. Comments with 3 reports are hidden until we look at them.</p>
+        </div>
+        <form class="panel" id="comment-form" data-endpoint="/api/comments" novalidate>
+          <p class="replying" hidden>Replying to <strong class="replying-to"></strong> <button type="button" class="link-btn cancel-reply">cancel</button></p>
+          <div class="field">
+            <label for="c-nick">Nickname</label>
+            <input type="text" id="c-nick" name="nickname" autocomplete="nickname" maxlength="30" required>
+          </div>
+          <div class="field">
+            <label for="c-msg">Your comment</label>
+            <textarea id="c-msg" name="message" maxlength="1000" required></textarea>
+          </div>
+          <div class="trap" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="check">
+            <input type="checkbox" name="consent" required>
+            <span>I understand my nickname and comment are public, and I agree to the <a href="/privacy.html">privacy policy</a>.</span>
+          </label>
+          <button class="btn" type="submit">Post comment</button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Latest</h2>
+        <ol class="comments" id="comment-list" aria-live="polite"><li class="empty">Loading comments…</li></ol>
+      </div>
+      <div class="wrap to-top-row"><a class="to-top" href="#top">Back to top</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="/">Salvage Wars</a>
+        <p>Made by Baha Kalmurat. Questions or requests to delete your data: <a href="mailto:hello@salvagewars.net">hello@salvagewars.net</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Links">
+        <a href="https://discord.gg/GcSFkYx4C" rel="noopener">Discord</a>
+        <a href="https://www.youtube.com/@salvagewarsgame" rel="noopener">YouTube</a>
+        <a href="/privacy.html">Privacy policy</a>
+        <a href="/terms.html">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/comments.js"></script>
+</body>
+</html>

@@ -66,4 +66,18 @@
   }
 
   document.querySelectorAll('form[data-endpoint]').forEach(handle);
+
+  // The game's "Send feedback" button opens /?build=N#feedback: fill in the version for the player.
+  var build = new URLSearchParams(location.search).get('build');
+  var buildField = document.getElementById('f-build');
+  if (build && buildField && !buildField.value) buildField.value = 'Build ' + build.replace(/[^0-9a-zA-Z.\- ]/g, '').slice(0, 30);
+
+  // Share: the phone's share sheet where there is one, otherwise copy the link.
+  var share = document.getElementById('share-site');
+  if (share) share.addEventListener('click', function () {
+    var data = { title: 'Salvage Wars', text: 'Salvage Wars - a mobile RTS where every wreck is worth something.', url: 'https://salvagewars.net' };
+    var out = document.getElementById('share-status');
+    if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(data.url).then(function () { if (out) out.textContent = 'Link copied.'; });
+  });
 })();

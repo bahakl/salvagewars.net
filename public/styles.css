@@ -223,3 +223,20 @@ textarea { min-height: 140px; resize: vertical; }
 }
 .to-top:hover { color: var(--steel); transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--steel); }
 .to-top:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--steel); }
+
+/* Comments page + community section (Beta 95) */
+.rules { margin-top: 1em; font-size: 0.95rem; }
+.comments { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 16px; }
+.comments .empty { padding: 18px 0; }
+.comment { background: var(--chalk); border: 2px solid var(--steel); padding: 14px 18px; box-shadow: 4px 4px 0 var(--steel); }
+.comment.reply { box-shadow: none; border-width: 0 0 0 4px; border-color: var(--patina); padding: 8px 0 8px 14px; background: transparent; }
+.replies { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
+.comment-head { margin: 0; font-size: 0.95rem; }
+.comment-date { color: #3F4F59; }
+.comment-body { margin: 6px 0 4px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.comment-actions { margin: 0; display: flex; gap: 16px; }
+.link-btn { background: none; border: 0; padding: 6px 0; min-height: 36px; font: 600 0.9rem var(--font-body); color: var(--patina); text-decoration: underline; cursor: pointer; }
+.link-btn:disabled { color: #6B7780; text-decoration: none; cursor: default; }
+.community-links { display: flex; flex-wrap: wrap; gap: 14px 16px; margin-top: 28px; }
+.btn-dark { background: var(--steel); color: var(--chalk); }
+.btn-dark:hover { color: var(--chalk); }

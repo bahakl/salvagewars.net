@@ -1,4 +1,6 @@
-// Handles the two form endpoints. Everything else is served from /public.
+import { handleComments } from './comments.js';
+
+// Handles the form endpoints and the public comments (src/comments.js). Everything else is served from /public.
 // Needs a D1 database bound as DB (see README.md). Without it, the forms
 // answer "not open yet" and the rest of the site still works.
 
@@ -66,6 +68,15 @@ async function feedback(data, env) {
 export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
+
+    if (pathname === '/api/comments' || pathname === '/api/comments/report' || pathname === '/api/admin') {
+      try {
+        return await handleComments(request, pathname, env, readJson);
+      } catch (err) {
+        console.error(err);
+        return reply({ error: 'Something went wrong on our side. Try again in a minute.' }, 500);
+      }
+    }
 
     if (pathname === '/api/signup' || pathname === '/api/feedback') {
       if (request.method !== 'POST') return reply({ error: 'Use POST.' }, 405);
