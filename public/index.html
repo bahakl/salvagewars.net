@@ -37,9 +37,17 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
+    <section class="hero" aria-label="Salvage Wars">
+      <div class="hero-film">
+        <div class="hero-media" aria-hidden="true">
+          <picture>
+            <source media="(max-width: 699px)" srcset="/assets/hero-phone-1.jpg" width="540" height="960">
+            <img src="/assets/hero-wide-1.jpg" width="1280" height="720" alt="" fetchpriority="high">
+          </picture>
+          <video id="hero-video" muted loop playsinline preload="none" tabindex="-1"
+                 data-wide="/assets/hero-wide-1.mp4" data-phone="/assets/hero-phone-1.mp4"></video>
+        </div>
+        <div class="wrap hero-copy">
           <h1>Salvage<br>Wars</h1>
           <p class="hero-lede">A mobile strategy game where every wreck is worth something. Your units fight on their own. Your gatherers haul the scrap home.</p>
           <div class="hero-actions">
@@ -47,64 +55,7 @@
             <a class="btn btn-ghost" href="#screens">See the battles</a>
           </div>
         </div>
-
-        <figure class="scene">
-          <svg id="wreck-loop" viewBox="0 112 640 188" role="img" aria-labelledby="scene-title">
-            <title id="scene-title">A gatherer forklift drives to a destroyed tank, lifts the wreck onto its forks, carries it to the dropoff pad and delivers it for metal.</title>
-            <rect width="640" height="300" fill="#1E3441"/>
-            <!-- ground -->
-            <rect y="230" width="640" height="70" fill="#162833"/>
-            <line x1="0" y1="230" x2="640" y2="230" stroke="#F3F2EC" stroke-opacity="0.35" stroke-width="2"/>
-            <g stroke="#F3F2EC" stroke-opacity="0.12" stroke-width="2">
-              <line x1="40" y1="262" x2="120" y2="262"/><line x1="200" y1="274" x2="300" y2="274"/>
-              <line x1="380" y1="258" x2="450" y2="258"/><line x1="500" y1="278" x2="600" y2="278"/>
-            </g>
-            <!-- dropoff pad -->
-            <rect x="505" y="226" width="120" height="8" fill="#F26A1B"/>
-            <g fill="#F3F2EC" font-family="'Big Shoulders Stencil Display', Impact, sans-serif" font-weight="900">
-              <text x="565" y="256" font-size="17" text-anchor="middle" letter-spacing="2">DROPOFF</text>
-              <text id="metal-pop" x="565" y="150" font-size="30" text-anchor="middle" fill="#F26A1B" opacity="0">
-                + METAL
-                <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.78;0.82;0.92;0.96;1" values="0;0;1;1;0;0"/>
-              </text>
-            </g>
-
-            <!-- tank wreck -->
-            <g transform="translate(330 217)">
-              <g>
-                <animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite"
-                  keyTimes="0;0.28;0.36;0.76;0.86;0.87;1"
-                  values="0 0;0 0;-45 -16;213 -16;213 -16;0 0;0 0"/>
-                <animate attributeName="opacity" dur="10s" repeatCount="indefinite"
-                  keyTimes="0;0.83;0.85;0.95;0.97;1" values="1;1;0;0;1;1"/>
-                <g>
-                  <animateTransform attributeName="transform" type="scale" dur="10s" repeatCount="indefinite"
-                    keyTimes="0;0.36;0.44;0.86;0.87;1" values="1;1;0.6;0.6;1;1"/>
-                  <rect x="-30" y="-2" width="60" height="14" rx="5" fill="#4A5B66"/>
-                  <path d="M-26 -2 L-18 -16 H20 L28 -2 Z" fill="#5B6D79"/>
-                  <rect x="-10" y="-26" width="26" height="12" rx="2" fill="#4A5B66"/>
-                  <rect x="14" y="-22" width="26" height="4" fill="#4A5B66" transform="rotate(14 14 -20)"/>
-                  <path d="M-22 -4 L-12 -14 M2 -2 L10 -12" stroke="#F26A1B" stroke-width="2" fill="none"/>
-                </g>
-              </g>
-            </g>
-
-            <!-- gatherer forklift, facing right -->
-            <g>
-              <animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite"
-                keyTimes="0;0.25;0.36;0.76;0.86;1"
-                values="80 230;232 230;232 230;490 230;490 230;80 230"/>
-              <rect x="-44" y="-42" width="66" height="28" rx="3" fill="#F26A1B"/>
-              <path d="M-36 -42 V-70 H-4 V-42" fill="none" stroke="#F3F2EC" stroke-width="4" stroke-linejoin="round"/>
-              <rect x="-36" y="-70" width="32" height="4" fill="#F3F2EC"/>
-              <rect x="28" y="-76" width="7" height="68" fill="#F3F2EC"/>
-              <rect x="35" y="-16" width="36" height="5" fill="#F3F2EC"/>
-              <circle cx="-26" cy="-11" r="11" fill="#0F1C25" stroke="#F3F2EC" stroke-width="3"/>
-              <circle cx="12" cy="-9" r="9" fill="#0F1C25" stroke="#F3F2EC" stroke-width="3"/>
-            </g>
-          </svg>
-          <figcaption>A destroyed unit leaves a wreck worth half its cost. A gatherer lifts it, carries it to the dropoff and turns it into metal.</figcaption>
-        </figure>
+        <button class="hero-pause" id="hero-pause" type="button" hidden>Pause video</button>
       </div>
       <div class="stripe" aria-hidden="true"></div>
     </section>

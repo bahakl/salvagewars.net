@@ -1,9 +1,23 @@
 (function () {
-  // Pause the hero animation for people who prefer reduced motion,
-  // on a frame where the forklift is next to the wreck.
-  var svg = document.getElementById('wreck-loop');
-  if (svg && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    try { svg.setCurrentTime(3); svg.pauseAnimations(); } catch (e) {}
+  // The film behind the title: only where motion is welcome and data isn't being saved, the upright cut on
+  // phones, paused while it is scrolled away. Everyone else keeps the still picture.
+  var film = document.getElementById('hero-video'), pause = document.getElementById('hero-pause');
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (film && pause && !calm && !(navigator.connection && navigator.connection.saveData)) {
+    var stopped = false; // by the visitor
+    var play = function () { var p = film.play(); if (p) p.catch(function () {}); };
+    film.muted = true;
+    film.src = matchMedia('(max-width: 699px)').matches ? film.dataset.phone : film.dataset.wide;
+    film.addEventListener('playing', function () { film.classList.add('is-playing'); pause.hidden = false; });
+    pause.addEventListener('click', function () {
+      stopped = !stopped;
+      if (stopped) film.pause(); else play();
+      pause.textContent = stopped ? 'Play video' : 'Pause video';
+    });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (seen) {
+      if (seen[seen.length - 1].isIntersecting) { if (!stopped) play(); } else film.pause();
+    }).observe(film);
+    else play();
   }
 
   var labels = {
