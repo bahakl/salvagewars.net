@@ -173,6 +173,7 @@ h3.gallery-title { margin: 44px 0 0; }
 @media (min-width: 900px) {
   .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); gap: 40px; margin-inline: 0; padding: 0; overflow: visible; }
   .gallery figure { flex: none; }
+  .gallery-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 26px; }
 }
 
 /* Forms */
