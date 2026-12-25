@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Salvage Wars: a mobile RTS where wrecks are worth fighting for</title>
-  <meta name="description" content="Salvage Wars is a mobile real-time strategy game. Your units fight on their own, and your gatherers haul wrecks home to fund the next wave. Join the Android beta.">
+  <meta name="description" content="Salvage Wars is a mobile real-time strategy game. Your units fight on their own, and your gatherers haul wrecks home to fund the next wave. Out now for Android on Google Play.">
   <meta name="theme-color" content="#1E3441">
   <meta property="og:title" content="Salvage Wars">
-  <meta property="og:description" content="A mobile RTS where every wreck is worth something. Join the Android beta.">
+  <meta property="og:description" content="A mobile RTS where every wreck is worth something. Out now on Google Play.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://salvagewars.net/">
   <meta property="og:image" content="https://salvagewars.net/assets/share-1.jpg">
@@ -29,7 +29,7 @@
         <a href="#how">How it plays</a>
         <a href="#units">Units</a>
         <a href="#campaign">Modes</a>
-        <a href="#beta">Join the beta</a>
+        <a href="#get">Get the game</a>
         <a href="#feedback">Feedback</a>
         <a href="#community">Community</a>
       </nav>
@@ -44,7 +44,7 @@
           <p class="hero-lede">A mobile strategy game where every wreck is worth something. Your units fight on their own. Your gatherers haul the scrap home.</p>
           <div class="hero-actions">
             <a class="btn" href="https://play.google.com/store/apps/details?id=net.salvagewars.game" rel="noopener">Get it on Google Play</a>
-            <a class="btn btn-ghost" href="#beta">Join the beta</a>
+            <a class="btn btn-ghost" href="#screens">See the battles</a>
           </div>
         </div>
 
@@ -148,7 +148,7 @@
         <h2>The units</h2>
         <p class="intro">Pan around the map, zoom out to see the whole battle or in to watch a fight up close. Rivers, bridges, canyons and ridges shape every battlefield.</p>
         <table class="units">
-          <caption>Units in the current test build</caption>
+          <caption>Units in the game</caption>
           <tbody>
             <tr><th scope="row">Robodog</th><td>A robot dog with a turret on its back. Walks on four legs.</td></tr>
             <tr><th scope="row">Tank</th><td>Turret and barrel with recoil. Fires at ground targets.</td></tr>
@@ -238,33 +238,23 @@
     <div class="wrap to-top-row"><a class="to-top" href="#top">Back to top</a></div>
     </section>
 
-    <section class="section" id="beta">
+    <section class="section" id="get">
+      <span id="beta"></span><!-- old links to /#beta land here -->
       <div class="wrap split">
         <div>
-          <h2>Join the beta</h2>
-          <p class="intro">The Android test runs through Google Play, so we need the email address of your Google account to add you. Signing up is optional. We only email you about the test.</p>
+          <h2>Get the game</h2>
+          <p class="intro">Salvage Wars is out now for Android. It is free to play, with ads and optional in-app purchases.</p>
         </div>
-        <form class="panel" id="beta-form" data-endpoint="/api/signup" novalidate>
-          <div class="field">
-            <label for="b-nick">Nickname</label>
-            <input type="text" id="b-nick" name="nickname" autocomplete="nickname" maxlength="40" required>
-          </div>
-          <div class="field">
-            <label for="b-email">Email for your Google account</label>
-            <input type="email" id="b-email" name="email" autocomplete="email" maxlength="120" required>
-          </div>
-          <div class="field">
-            <label for="b-device">Phone model <span class="hint" style="display:inline">(optional)</span></label>
-            <input type="text" id="b-device" name="device" maxlength="60" placeholder="For example: Galaxy A54">
-          </div>
-          <div class="trap" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-          <label class="check">
-            <input type="checkbox" name="consent" required>
-            <span>I agree to the <a href="/privacy.html">privacy policy</a> and to be emailed about the beta.</span>
-          </label>
-          <button class="btn" type="submit">Join the beta</button>
-          <p class="status" role="status" aria-live="polite"></p>
-        </form>
+        <div class="panel">
+          <h3>What you get</h3>
+          <ul>
+            <li>A four-episode tutorial campaign</li>
+            <li>56 missions with up to three stars each</li>
+            <li>Skirmish and Quick Match against an AI that adapts to you</li>
+            <li>Co-op, 1v1 and 2v2 online</li>
+          </ul>
+          <p><a class="btn" href="https://play.google.com/store/apps/details?id=net.salvagewars.game" rel="noopener">Get it on Google Play</a></p>
+        </div>
       </div>
     <div class="wrap to-top-row"><a class="to-top" href="#top">Back to top</a></div>
     </section>
@@ -273,7 +263,7 @@
       <div class="wrap split">
         <div>
           <h2>Send feedback</h2>
-          <p class="intro">Found a bug, have an idea, or think a unit is too strong? Tell us. You don't need to sign up for the beta to send feedback.</p>
+          <p class="intro">Found a bug, have an idea, or think a unit is too strong? Tell us. You don't need an account to send feedback.</p>
         </div>
         <form class="panel" id="feedback-form" data-endpoint="/api/feedback" novalidate>
           <div class="field">

@@ -7,7 +7,6 @@
   }
 
   var labels = {
-    'beta-form': { idle: 'Join the beta', busy: 'Joining…' },
     'feedback-form': { idle: 'Send feedback', busy: 'Sending…' }
   };
 
