@@ -1,0 +1,112 @@
+Přejít na obsah
+mobilní strategie, kde se vyplatí bojovat o vraky
+Jak se hraje
+Jednotky
+Režimy
+Stáhnout hru
+Zpětná vazba
+Komunita
+Mobilní strategie, kde má každý vrak svou cenu. Vaše jednotky bojují samy. Sběrači svážejí šrot domů.
+Stáhnout z Google Play
+Podívat se na bitvy
+Pozastavit video
+Přehrát video
+Nahoru
+
+Vy stavíte základnu, armáda jedná sama. Suroviny jsou dvě: energie, kterou generátory vyrábějí samy, a kov, který sběrači vozí z hromad šrotu a čerstvých vraků. Šrot na mapě dojde, proto na vracích záleží.
+Postavte budovu
+Stiskněte ikonu, přetáhněte ji na mapu a pusťte. Budova hned začne pracovat.
+Jednotky se staví samy
+Každá budova vyrábí jednotky tak rychle, jak zvládne. Žádné fronty ani výběr.
+Pozastavte nebo zbourejte
+Klepnutím budovu pozastavíte: přestane vyrábět a šetří kov i energii. Bourání je zdarma a vrátí polovinu kovu.
+Pochodují a bojují
+Jednotky míří na nepřítele a útočí na vše, co potkají. Umístěte vlajku a pošlete celou armádu na jedno místo.
+Zůstávají vraky
+Zničená jednotka zanechá vrak v hodnotě poloviny své ceny. Drony při nárazu vybuchnou a nezanechají nic.
+Sběrači je odvezou domů
+Vysokozdvižné vozíky vozí vraky do Skladu. Každý Sklad má dva sběrače, takže stavte další Sklady.
+
+Posouvejte mapu, oddalte ji a vidíte celou bitvu, nebo si přibližte jeden souboj. Řeky, mosty, kaňony a hřebeny utvářejí každé bojiště.
+Robotický pes s věží na zádech. Chodí po čtyřech.
+Věž a hlaveň se zpětným rázem. Střílí na pozemní cíle.
+Bitevní vrtulník se dvěma rotory v prstencích. Létá nad bojištěm a pálí rakety.
+Kolový odpalovač na nákladním autě. Sleduje letouny a sestřeluje je naváděnými střelami.
+Vysokozdvižný vozík, který vozí vraky do skladu. Zatáčí zadními koly jako ten skutečný.
+Vletí do cíle a vybuchne. Nezanechá vrak.
+
+čtyři příběhové epizody podél Železné řeky pro začátečníky. Každá učí na vlastní mapě něco nového: od kovu a energie po tanky, protivzdušnou obranu, drony a řízenou střelu.
+56 misí
+záchrany, poslední obrana, zastavení tankových kolon, dobývání vlajky a další, až se třemi hvězdami a těžší variantou.
+Šarvátka a Rychlý zápas
+vyberte mapu a obtížnost, od „Jsem farmář“ po Noční můru, nebo nechte Auto, ať se vám přizpůsobí. Zvyšujte hodnosti jednotek a budov a odemykejte výhody.
+
+Snímky obrazovky
+Útok přes most
+Podzim na Železné řece
+Robopsi útočí na základnu
+Vrtulníky v noci
+Stavět, pozastavit, útočit
+Ruiny v poušti
+Střet dvou armád
+Pod palbou raket
+Dva velitelé, jedna základna
+
+je k dispozici pro Android. Hra je zdarma, s reklamami a volitelnými nákupy.
+Co dostanete
+Výuková kampaň se čtyřmi epizodami
+56 misí, v každé až tři hvězdy
+Šarvátka a Rychlý zápas proti AI, která se vám přizpůsobí
+Kooperace, 1 na 1 a 2 na 2 online
+
+Našli jste chybu, máte nápad, nebo je některá jednotka moc silná? Napište nám. Účet nepotřebujete.
+Čeho se to týká?
+Chyba
+Nápad
+Vyvážení: jednotka je moc silná nebo slabá
+Něco jiného
+Vaše zpráva
+U chyby napište, co jste dělali a co se stalo.
+Verze hry
+(nepovinné)
+E-mail, pokud chcete odpověď
+Souhlasím se {zásadami ochrany soukromí}.
+
+Odesílání…
+Vyplňte povinná pole a zaškrtněte políčko.
+Odesláno. Děkujeme, čteme každou zprávu.
+Něco se pokazilo. Zkuste to za minutu.
+Server není dostupný. Zkontrolujte připojení a zkuste to znovu.
+Napište pár slov o tom, co nám chcete říct.
+E-mailová adresa není platná. Opravte ji nebo nechte pole prázdné.
+Odkaz zkopírován.
+
+Povídejte si s ostatními hráči, sdílejte nápady a sledujte hru v akci. Komentáře vidí všichni, formulář výše zůstává soukromý.
+Autor: Baha Kalmurat.
+Dotazy nebo žádosti o smazání údajů:
+Podmínky
+
+Soukromá zpráva
+Nápady, názory, přání. Vše je tu veřejné: ostatní hráči to mohou číst a odpovídat. Našli jste chybu nebo chcete napsat soukromě? Použijte {formulář}.
+Buďte přátelští: žádné urážky, odkazy ani osobní údaje. Komentáře se 3 nahlášeními skryjeme, dokud je neprověříme.
+Odpověď pro:
+zrušit
+Přezdívka
+Váš komentář
+Rozumím, že má přezdívka a komentář jsou veřejné, a souhlasím se {zásadami ochrany soukromí}.
+Odeslat komentář
+Nejnovější
+Načítání komentářů…
+Odpovědět
+Nahlásit
+Nahlášeno
+Nahlášení se nezdařilo
+Klepněte znovu pro nahlášení
+Zatím žádné komentáře. Buďte první!
+Komentáře se nepodařilo načíst. Zkuste to později.
+Odesílání…
+Vyplňte přezdívku a komentář a zaškrtněte políčko.
+Zveřejněno. Děkujeme!
+Buďte prosím přátelští: komentář obsahuje nepovolená slova.
+Odkazy v komentářích nejsou povoleny.
+Píšete příliš často. Počkejte pár minut.

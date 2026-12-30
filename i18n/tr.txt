@@ -1,0 +1,112 @@
+İçeriğe geç
+her enkazın bir ganimet olduğu mobil strateji oyunu
+Nasıl oynanır
+Birlikler
+Modlar
+Oyunu indir
+Geri bildirim
+Topluluk
+Her enkazın bir ganimet olduğu mobil strateji oyunu. Birlikleriniz kendi başına savaşır. Toplayıcılarınız hurdayı üsse taşır.
+Google Play'den indir
+Savaşları gör
+Videoyu durdur
+Videoyu oynat
+Başa dön
+
+Üssü siz kurarsınız, ordu kendi kendini yönetir. İki kaynak vardır: jeneratörlerin kendiliğinden ürettiği enerji ve toplayıcıların hurda yığınlarıyla taze enkazlardan topladığı metal. Haritadaki hurda tükenir, bu yüzden enkazlar değerlidir.
+Bina yerleştirin
+Bir simgeye basın, haritaya sürükleyip bırakın. Bina yere indiği anda çalışmaya başlar.
+Birlikler kendiliğinden üretilir
+Her bina elinden geldiğince hızlı birlik üretir. Sıraya koymak ya da seçmek yok.
+Duraklatın ya da yıkın
+Bir binaya dokunup duraklatın: birlik üretmeyi bırakır, metaliniz ve enerjiniz başka işlere kalır. Yıkmak ücretsizdir ve metalin yarısını geri verir.
+Yürür ve savaşırlar
+Birlikler düşmana ilerler ve karşılarına çıkana saldırır. Bayrağı dikin, bütün ordu o noktaya gidip orayı tutsun.
+Enkaz kalır
+Yok edilen birlik, maliyetinin yarısı değerinde bir enkaz bırakır. Dronlar çarpınca patlar ve geriye bir şey kalmaz.
+Toplayıcılar eve taşır
+Forklift toplayıcılar enkazları Depo'ya taşır. Her Depo iki toplayıcı çalıştırır; daha çok toplayıcı için daha çok Depo kurun.
+
+Haritada gezinin, bütün savaşı görmek için uzaklaşın ya da bir çatışmayı yakından izleyin. Nehirler, köprüler, kanyonlar ve sırtlar her savaş alanını şekillendirir.
+Sırtında taret taşıyan robot köpek. Dört ayak üstünde yürür.
+Geri tepen namlusu ve tareti vardır. Yerdeki hedeflere ateş eder.
+İki kanallı pervaneyle havalanan savaş helikopteri. Sahanın üstünde uçar ve roket atar.
+Kamyon üzerinde tekerlekli fırlatıcı. Hava araçlarını izler ve güdümlü füzelerle düşürür.
+Enkazları depoya taşıyan forklift. Gerçeği gibi arka tekerlekleriyle döner.
+Hedefine dalar ve patlar. Enkaz bırakmaz.
+
+İron Nehir boyunca geçen, ilk kez oynayanlar için hazırlanmış dört hikâye bölümü. Her biri kendi haritasında oyunun yeni bir yönünü öğretir: metal ve enerjiden tanklara, hava savunmasına, dronlara ve seyir füzesine kadar.
+56 görev
+kurtarma, son savunma, tank kollarını durdurma, bayrak kapmaca ve dahası. Her görevde üç yıldıza kadar kazanabilir, isterseniz "daha zor" oynayabilirsiniz.
+Çatışma ve Hızlı Maç
+bir harita ve "Ben çiftçiyim"den Kâbus'a kadar bir zorluk seçin ya da Otomatik, oyununuza göre ayarlasın. Birliklerinizin ve binalarınızın rütbesini yükseltip yeni avantajlar açın.
+
+Ekran görüntüleri
+Köprüden hücum
+İron Nehir'de sonbahar
+Robot Köpekler üssü basıyor
+Gece helikopterleri
+Kur, duraklat, saldır
+Çöl harabeleri
+İki ordu çarpışıyor
+Füze ateşi altında
+İki komutan, tek üs
+
+Android için şimdi yayında. Oynaması ücretsiz; reklamlar ve isteğe bağlı uygulama içi satın almalar içerir.
+Oyunda neler var
+Dört bölümlük eğitim seferi
+Her birinde üç yıldıza kadar 56 görev
+Size uyum sağlayan yapay zekâya karşı Çatışma ve Hızlı Maç
+Çevrimiçi ortak oyun, 1v1 ve 2v2
+
+Hata mı buldunuz, fikriniz mi var ya da bir birlik fazla mı güçlü? Bize yazın. Geri bildirim için hesap gerekmez.
+Konu nedir?
+Bir hata
+Bir fikir
+Denge: bir birlik fazla güçlü ya da zayıf
+Başka bir şey
+Mesajınız
+Hata bildiriyorsanız ne yaptığınızı ve ne olduğunu yazın.
+Oyun sürümü
+(isteğe bağlı)
+Yanıt isterseniz e-posta
+{Gizlilik politikasını} kabul ediyorum.
+
+Gönderiliyor…
+Devam etmek için gerekli alanları doldurun ve kutuyu işaretleyin.
+Gönderildi. Teşekkürler, her mesajı okuyoruz.
+Bir şeyler ters gitti. Bir dakika sonra tekrar deneyin.
+Sunucuya ulaşılamadı. Bağlantınızı kontrol edip tekrar deneyin.
+Anlatmak istediğinizi birkaç kelimeyle yazın.
+E-posta adresi geçerli değil. Düzeltin ya da boş bırakın.
+Bağlantı kopyalandı.
+
+Diğer oyuncularla konuşun, fikirlerinizi paylaşın ve oyunu izleyin. Yorumlar herkese açıktır; yukarıdaki form ise gizli kalır.
+Yapımcı: Baha Kalmurat.
+Sorularınız ya da verilerinizin silinmesi için:
+Koşullar
+
+Özel geri bildirim
+Fikirler, görüşler, görmek istedikleriniz. Buradaki her şey herkese açıktır; diğer oyuncular okuyup yanıtlayabilir. Hata mı buldunuz ya da özel bir şey mi yazmak istiyorsunuz? {Geri bildirim formunu} kullanın.
+Nazik olun: hakaret, bağlantı ve kişisel bilgi yok. 3 kez bildirilen yorumlar biz bakana kadar gizlenir.
+Yanıtlanan:
+iptal
+Takma ad
+Yorumunuz
+Takma adımın ve yorumumun herkese açık olduğunu anlıyorum ve {gizlilik politikasını} kabul ediyorum.
+Yorumu gönder
+En yeniler
+Yorumlar yükleniyor…
+Yanıtla
+Bildir
+Bildirildi
+Bildirilemedi
+Bildirmek için tekrar dokunun
+Henüz yorum yok. İlk siz yazın!
+Yorumlar yüklenemedi. Daha sonra tekrar deneyin.
+Gönderiliyor…
+Takma adınızı ve yorumunuzu yazıp kutuyu işaretleyin.
+Gönderildi. Teşekkürler!
+Lütfen nazik olun: yorumda izin vermediğimiz sözler var.
+Yorumlarda bağlantıya izin verilmiyor.
+Çok sık yazıyorsunuz. Birkaç dakika bekleyip tekrar deneyin.

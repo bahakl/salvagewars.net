@@ -1,0 +1,112 @@
+Pređi na sadržaj
+mobilna strategija u kojoj vredi boriti se za olupine
+Kako se igra
+Jedinice
+Režimi
+Preuzmi igru
+Utisak
+Zajednica
+Mobilna strategija u kojoj svaka olupina nešto vredi. Vaše jedinice se bore same. Sakupljači voze otpad kući.
+Preuzmi sa Google Play-a
+Pogledaj bitke
+Zaustavi video
+Pusti video
+Na vrh
+
+Vi gradite bazu, a vojska radi sama. Postoje dva resursa: energija, koju generatori sami proizvode, i metal, koji sakupljači dovoze sa gomila otpada i svežih olupina. Otpad na mapi se troši, zato su olupine važne.
+Postavite zgradu
+Pritisnite ikonu, prevucite je na mapu i pustite. Zgrada odmah počinje da radi.
+Jedinice se prave same
+Svaka zgrada pravi jedinice što brže može. Bez redova i biranja.
+Pauzirajte ili srušite
+Dodirnite zgradu da je pauzirate: prestaje da pravi jedinice i štedi metal i energiju. Rušenje je besplatno i vraća pola metala.
+Marširaju i bore se
+Jedinice idu ka neprijatelju i napadaju sve što sretnu. Postavite zastavu da pošaljete celu vojsku na jedno mesto i držite ga.
+Ostaju olupine
+Uništena jedinica ostavlja olupinu vrednu pola njene cene. Dronovi eksplodiraju pri udaru i ne ostavljaju ništa.
+Sakupljači ih voze kući
+Viljuškari voze olupine u Skladište. Svako Skladište ima dva sakupljača, zato gradite više Skladišta.
+
+Pomerajte mapu, udaljite je da vidite celu bitku ili je približite da gledate okršaj izbliza. Reke, mostovi, kanjoni i grebeni oblikuju svako bojno polje.
+Robot pas sa kupolom na leđima. Hoda na četiri noge.
+Kupola i cev sa trzajem. Gađa ciljeve na zemlji.
+Borbeni helikopter sa dva rotora u prstenovima. Leti iznad polja i ispaljuje rakete.
+Lanser na točkovima na kamionu. Prati letelice i obara ih navođenim raketama.
+Viljuškar koji vozi olupine u skladište. Skreće zadnjim točkovima, kao pravi.
+Uleti u cilj i eksplodira. Ne ostavlja olupinu.
+
+četiri epizode sa pričom duž Gvozdene reke za početnike. Svaka uči nečem novom na svojoj mapi: od metala i energije do tenkova, protivvazdušne odbrane, dronova i krstareće rakete.
+56 misija
+spasavanja, poslednja odbrana, zaustavljanje tenkovskih kolona, osvajanje zastave i još mnogo toga, sa do tri zvezdice i težom varijantom.
+Okršaj i Brzi meč
+izaberite mapu i težinu, od „Ja sam farmer“ do Košmara, ili pustite da se Auto prilagodi vama. Podižite rang jedinica i zgrada da otključate prednosti.
+
+Slike iz igre
+Juriš preko mosta
+Jesen na Gvozdenoj reci
+Robopsi napadaju bazu
+Helikopteri noću
+Gradi, pauziraj, napadaj
+Ruševine u pustinji
+Sudar dve vojske
+Pod raketnom vatrom
+Dva komandanta, jedna baza
+
+je dostupna za Android. Igra je besplatna, sa reklamama i opcionim kupovinama.
+Šta dobijate
+Kampanja za obuku sa četiri epizode
+56 misija, do tri zvezdice u svakoj
+Okršaj i Brzi meč protiv AI koji se prilagođava vama
+Saradnja, 1 na 1 i 2 na 2 onlajn
+
+Našli ste grešku, imate ideju ili mislite da je neka jedinica prejaka? Pišite nam. Nalog nije potreban.
+O čemu je reč?
+Greška
+Ideja
+Balans: jedinica je prejaka ili preslaba
+Nešto drugo
+Vaša poruka
+Za grešku napišite šta ste radili i šta se desilo.
+Verzija igre
+(opciono)
+E-pošta, ako želite odgovor
+Prihvatam {politiku privatnosti}.
+
+Slanje…
+Popunite obavezna polja i označite kućicu.
+Poslato. Hvala, čitamo svaku poruku.
+Nešto nije u redu. Pokušajte za minut.
+Server nije dostupan. Proverite vezu i pokušajte ponovo.
+Napišite u par reči šta želite da nam kažete.
+Adresa e-pošte nije ispravna. Ispravite je ili ostavite prazno.
+Link je kopiran.
+
+Razgovarajte sa drugim igračima, delite ideje i gledajte igru na delu. Komentare vide svi, a obrazac iznad ostaje privatan.
+Autor: Baha Kalmurat.
+Pitanja ili zahtevi za brisanje podataka:
+Uslovi
+
+Privatna poruka
+Ideje, mišljenja, želje. Ovde je sve javno: drugi igrači mogu da čitaju i odgovore. Našli ste grešku ili želite da nam pišete privatno? Koristite {obrazac}.
+Budite ljubazni: bez uvreda, linkova i ličnih podataka. Komentari sa 3 prijave se skrivaju dok ih ne pregledamo.
+Odgovor za:
+otkaži
+Nadimak
+Vaš komentar
+Razumem da su moj nadimak i komentar javni i prihvatam {politiku privatnosti}.
+Objavi komentar
+Najnovije
+Učitavanje komentara…
+Odgovori
+Prijavi
+Prijavljeno
+Prijava nije uspela
+Dodirnite ponovo da prijavite
+Još nema komentara. Budite prvi!
+Komentari nisu učitani. Pokušajte kasnije.
+Objavljivanje…
+Upišite nadimak i komentar i označite kućicu.
+Objavljeno. Hvala!
+Budite ljubazni: komentar sadrži reči koje ne dozvoljavamo.
+Linkovi u komentarima nisu dozvoljeni.
+Pišete prečesto. Sačekajte nekoliko minuta.

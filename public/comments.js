@@ -1,4 +1,11 @@
 (function () {
+  // The page's own language (i18n/build.py puts the words into the translated pages); English is the key.
+  function t(s) { return (window.SW_T && window.SW_T[s]) || s; }
+
+  document.querySelectorAll('[data-lang]').forEach(function (a) {
+    a.addEventListener('click', function () { try { localStorage.setItem('lang', a.dataset.lang); } catch (e) {} });
+  });
+
   var form = document.getElementById('comment-form');
   var list = document.getElementById('comment-list');
   var replyTo = null;
@@ -11,7 +18,7 @@
   }
 
   function when(iso) {
-    try { return new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }); }
+    try { return new Date(iso).toLocaleDateString(window.SW_T ? document.documentElement.lang : undefined, { day: 'numeric', month: 'short', year: 'numeric' }); }
     catch (e) { return ''; }
   }
 
@@ -31,17 +38,17 @@
     li.appendChild(el('p', 'comment-body', c.message));
     var actions = el('p', 'comment-actions');
     if (!isReply) {
-      var r = el('button', 'link-btn', 'Reply');
+      var r = el('button', 'link-btn', t('Reply'));
       r.type = 'button';
       r.addEventListener('click', function () { startReply(c); });
       actions.appendChild(r);
     }
-    var rep = el('button', 'link-btn', 'Report');
+    var rep = el('button', 'link-btn', t('Report'));
     rep.type = 'button';
     rep.addEventListener('click', function () {
       if (!confirmReport(rep)) return;
       post('/api/comments/report', { id: c.id }).then(function (res) {
-        rep.textContent = res.ok ? 'Reported' : 'Could not report';
+        rep.textContent = t(res.ok ? 'Reported' : 'Could not report');
         rep.disabled = true;
       });
     });
@@ -54,8 +61,8 @@
   function confirmReport(btn) {
     if (btn.dataset.armed === '1') return true;
     btn.dataset.armed = '1';
-    btn.textContent = 'Tap again to report';
-    setTimeout(function () { if (!btn.disabled) { btn.dataset.armed = ''; btn.textContent = 'Report'; } }, 4000);
+    btn.textContent = t('Tap again to report');
+    setTimeout(function () { if (!btn.disabled) { btn.dataset.armed = ''; btn.textContent = t('Report'); } }, 4000);
     return false;
   }
 
@@ -64,7 +71,7 @@
       list.textContent = '';
       var all = (body && body.comments) || [];
       var roots = all.filter(function (c) { return c.parent_id == null; });
-      if (!roots.length) { list.appendChild(el('li', 'empty', 'No comments yet. Be the first!')); return; }
+      if (!roots.length) { list.appendChild(el('li', 'empty', t('No comments yet. Be the first!'))); return; }
       roots.forEach(function (c) {
         var li = card(c, false);
         var replies = all.filter(function (r) { return r.parent_id === c.id; }).reverse(); // oldest reply first
@@ -77,7 +84,7 @@
       });
     }).catch(function () {
       list.textContent = '';
-      list.appendChild(el('li', 'empty', 'Could not load comments. Try again later.'));
+      list.appendChild(el('li', 'empty', t('Could not load comments. Try again later.')));
     });
   }
 
@@ -101,7 +108,7 @@
     if (!form.checkValidity()) {
       form.reportValidity();
       status.dataset.state = 'error';
-      status.textContent = 'Fill in your nickname and comment, and tick the box.';
+      status.textContent = t('Fill in your nickname and comment, and tick the box.');
       return;
     }
     var data = {
@@ -112,10 +119,10 @@
     };
     if (replyTo != null) data.parent_id = replyTo;
     button.disabled = true;
-    button.textContent = 'Posting…';
+    button.textContent = t('Posting…');
     post(form.dataset.endpoint, data).then(function (res) {
       status.dataset.state = res.ok ? 'ok' : 'error';
-      status.textContent = res.ok ? (res.body.message || 'Posted.') : (res.body.error || 'Something went wrong. Try again in a minute.');
+      status.textContent = t(res.ok ? (res.body.message || 'Posted.') : (res.body.error || 'Something went wrong. Try again in a minute.'));
       if (res.ok) {
         var nick = form.elements.nickname.value;
         form.reset();
@@ -126,10 +133,10 @@
       }
     }).catch(function () {
       status.dataset.state = 'error';
-      status.textContent = 'Could not reach the server. Check your connection and try again.';
+      status.textContent = t('Could not reach the server. Check your connection and try again.');
     }).then(function () {
       button.disabled = false;
-      button.textContent = 'Post comment';
+      button.textContent = t('Post comment');
     });
   });
 

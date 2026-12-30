@@ -1,4 +1,7 @@
 (function () {
+  // The page's own language (i18n/build.py puts the words into the translated pages); English is the key.
+  function t(s) { return (window.SW_T && window.SW_T[s]) || s; }
+
   // The film behind the title: only where motion is welcome and data isn't being saved, the upright cut on
   // phones, paused while it is scrolled away. Everyone else keeps the still picture.
   var film = document.getElementById('hero-video'), pause = document.getElementById('hero-pause');
@@ -12,7 +15,7 @@
     pause.addEventListener('click', function () {
       stopped = !stopped;
       if (stopped) film.pause(); else play();
-      pause.textContent = stopped ? 'Play video' : 'Pause video';
+      pause.textContent = t(stopped ? 'Play video' : 'Pause video');
     });
     if ('IntersectionObserver' in window) new IntersectionObserver(function (seen) {
       if (seen[seen.length - 1].isIntersecting) { if (!stopped) play(); } else film.pause();
@@ -21,7 +24,7 @@
   }
 
   var labels = {
-    'feedback-form': { idle: 'Send feedback', busy: 'Sending…' }
+    'feedback-form': { idle: t('Send feedback'), busy: t('Sending…') }
   };
 
   function setStatus(form, state, text) {
@@ -34,11 +37,11 @@
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       var button = form.querySelector('button[type="submit"]');
-      var label = labels[form.id] || { idle: button.textContent, busy: 'Sending…' };
+      var label = labels[form.id] || { idle: button.textContent, busy: t('Sending…') };
 
       if (!form.checkValidity()) {
         form.reportValidity();
-        setStatus(form, 'error', 'Fill in the required fields and tick the box to continue.');
+        setStatus(form, 'error', t('Fill in the required fields and tick the box to continue.'));
         return;
       }
 
@@ -63,13 +66,13 @@
         .then(function (result) {
           if (result.ok) {
             form.reset();
-            setStatus(form, 'ok', result.body.message || 'Sent. Thank you.');
+            setStatus(form, 'ok', t(result.body.message || 'Sent. Thank you.'));
           } else {
-            setStatus(form, 'error', result.body.error || 'Something went wrong. Try again in a minute.');
+            setStatus(form, 'error', t(result.body.error || 'Something went wrong. Try again in a minute.'));
           }
         })
         .catch(function () {
-          setStatus(form, 'error', 'Could not reach the server. Check your connection and try again.');
+          setStatus(form, 'error', t('Could not reach the server. Check your connection and try again.'));
         })
         .then(function () {
           button.disabled = false;
@@ -85,12 +88,17 @@
   var buildField = document.getElementById('f-build');
   if (build && buildField && !buildField.value) buildField.value = 'Build ' + build.replace(/[^0-9a-zA-Z.\- ]/g, '').slice(0, 30);
 
+  // The language menu: what was picked stays picked (the English page looks at it first).
+  document.querySelectorAll('[data-lang]').forEach(function (a) {
+    a.addEventListener('click', function () { try { localStorage.setItem('lang', a.dataset.lang); } catch (e) {} });
+  });
+
   // Share: the phone's share sheet where there is one, otherwise copy the link.
   var share = document.getElementById('share-site');
   if (share) share.addEventListener('click', function () {
-    var data = { title: 'Salvage Wars', text: 'Salvage Wars - a mobile RTS where every wreck is worth something.', url: 'https://salvagewars.net' };
+    var data = { title: 'Salvage Wars', text: 'Salvage Wars - ' + t('a mobile RTS where every wreck is worth something.'), url: 'https://salvagewars.net' + (window.SW_T ? location.pathname : '') };
     var out = document.getElementById('share-status');
     if (navigator.share) { navigator.share(data).catch(function () {}); return; }
-    if (navigator.clipboard) navigator.clipboard.writeText(data.url).then(function () { if (out) out.textContent = 'Link copied.'; });
+    if (navigator.clipboard) navigator.clipboard.writeText(data.url).then(function () { if (out) out.textContent = t('Link copied.'); });
   });
 })();
